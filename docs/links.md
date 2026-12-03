@@ -8,8 +8,8 @@ modify the components. -->
 [`Magnet`]: https://docs.rs/stem_magnet/{{VERSION}}/stem_magnet/magnet/trait.Magnet.html
 [`BlockMagnet`]: https://docs.rs/stem_magnet/{{VERSION}}/stem_magnet/block/struct.BlockMagnet.html
 [`BreadLoafMagnet`]: https://docs.rs/stem_magnet/{{VERSION}}/stem_magnet/bread_loaf/struct.BreadLoafMagnet.html
-[`ArcParallelMagnet`]: https://docs.rs/stem_magnet/{{VERSION}}/stem_magnet/arc/struct.ArcParallelMagnet.html
-[`ArcSegmentMagnet`]: https://docs.rs/stem_magnet/{{VERSION}}/stem_magnet/arc/struct.ArcSegmentMagnet.html
+[`ArcParallelMagnet`]: https://docs.rs/stem_magnet/{{VERSION}}/stem_magnet/arc/parallel/struct.ArcParallelMagnet.html
+[`ArcSegmentMagnet`]: https://docs.rs/stem_magnet/{{VERSION}}/stem_magnet/arc/segment/struct.ArcSegmentMagnet.html
 [magnet_types_overview.svg]: https://raw.githubusercontent.com/StefanMathis/stem_magnet/refs/heads/main/docs/img/magnet_types_overview.svg
 
 [![Documentation](https://docs.rs/stem_magnet/badge.svg)](https://docs.rs/stem_magnet)
